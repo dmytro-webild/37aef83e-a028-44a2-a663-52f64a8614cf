@@ -70,7 +70,7 @@ export default function LandingPage() {
           href: "#about",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/woman-dentist-office-smiling_23-2148338134.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/woman-dentist-office-smiling_23-2148338134.jpg?_wi=1"
       imageAlt="Vriendelijke tandarts in praktijk"
       mediaAnimation="slide-up"
       avatars={[
@@ -143,14 +143,14 @@ export default function LandingPage() {
           title: "Algemene controle",
           description: "Periodieke controle van uw gebit om problemen te voorkomen.",
           phoneOne: {
-            imageSrc: "http://img.b2bpic.net/free-photo/two-young-beautiful-smiling-women-white-bathrobes-towels-head_158538-18109.jpg",
+            imageSrc: "http://img.b2bpic.net/free-photo/two-young-beautiful-smiling-women-white-bathrobes-towels-head_158538-18109.jpg?_wi=1",
             imageAlt: "Controle",
           },
           phoneTwo: {
             imageSrc: "http://img.b2bpic.net/free-photo/young-female-dentist-showing-patient-dental-xray-dentistry-concept_169016-66978.jpg",
             imageAlt: "Controle",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/woman-dentist-office-smiling_23-2148338134.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/woman-dentist-office-smiling_23-2148338134.jpg?_wi=2",
           imageAlt: "tandheelkundige controle modern",
         },
         {
@@ -164,7 +164,7 @@ export default function LandingPage() {
             imageSrc: "http://img.b2bpic.net/free-photo/dental-chair-with-medical-tools_140725-7681.jpg",
             imageAlt: "Reinigen",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/dentist-explaining-dental-hygiene-female-patient_23-2147862034.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/dentist-explaining-dental-hygiene-female-patient_23-2147862034.jpg?_wi=1",
           imageAlt: "tandheelkundige controle modern",
         },
         {
@@ -178,7 +178,7 @@ export default function LandingPage() {
             imageSrc: "http://img.b2bpic.net/free-photo/dentist-examining-patient-teeth-dental-office_651396-3413.jpg",
             imageAlt: "Herstel",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/male-dentist-showing-dental-jaw-happy-female-patient_23-2147862035.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/male-dentist-showing-dental-jaw-happy-female-patient_23-2147862035.jpg?_wi=1",
           imageAlt: "tandheelkundige controle modern",
         },
       ]}
@@ -218,7 +218,7 @@ export default function LandingPage() {
           button: {
             text: "Afspraak maken",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/dentist-explaining-dental-hygiene-female-patient_23-2147862034.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/dentist-explaining-dental-hygiene-female-patient_23-2147862034.jpg?_wi=2",
           imageAlt: "tandarts team professioneel vriendelijk",
         },
         {
@@ -234,7 +234,7 @@ export default function LandingPage() {
           button: {
             text: "Afspraak maken",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/woman-dentist-office-smiling_23-2148338134.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/woman-dentist-office-smiling_23-2148338134.jpg?_wi=3",
           imageAlt: "tandarts team professioneel vriendelijk",
         },
         {
@@ -250,7 +250,7 @@ export default function LandingPage() {
           button: {
             text: "Afspraak maken",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/two-young-beautiful-smiling-women-white-bathrobes-towels-head_158538-18109.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/two-young-beautiful-smiling-women-white-bathrobes-towels-head_158538-18109.jpg?_wi=2",
           imageAlt: "tandarts team professioneel vriendelijk",
         },
       ]}
@@ -270,7 +270,7 @@ export default function LandingPage() {
           role: "Patiënt",
           company: "via Google",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/male-dentist-showing-dental-jaw-happy-female-patient_23-2147862035.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/male-dentist-showing-dental-jaw-happy-female-patient_23-2147862035.jpg?_wi=2",
         },
         {
           id: "2",
